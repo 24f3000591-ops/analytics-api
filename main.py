@@ -4,7 +4,7 @@ from pydantic import BaseModel
 from typing import List
 
 API_KEY = "ak_78u9arlsm6ep0kc43hz8asqz"
-EMAIL = "YOUR_EMAIL@example.com"   # <-- Replace this
+EMAIL = "24f3000591@ds.study.iitm.ac.in"   # <-- Replace this
 
 app = FastAPI()
 
